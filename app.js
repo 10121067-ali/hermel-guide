@@ -12,7 +12,7 @@ function setLang(lang) {
   body.dir = lang === "ar" ? "rtl" : "ltr";
   body.lang = lang;
   langBtn.textContent = lang === "ar" ? "English" : "العربية";
-  search.placeholder = lang === "ar" ? "ابحث: مطعم، مستشفى، سوق..." : "Search: restaurant, hospital, market...";
+  search.placeholder = lang === "ar" ? "ابحث: صيدلية، مطعم، سوق، هاتف..." : "Search: pharmacy, restaurant, market, phone...";
   localStorage.setItem("hermel-lang", lang);
 }
 

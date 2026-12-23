@@ -5,20 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>الهرمل | دليل المنطقة</title>
   <meta name="description" content="دليل تعريفي بمنطقة الهرمل في لبنان: التاريخ، الآثار، نهر العاصي، البلدات، المدينة، وما يحتاجه الزائر قبل الوصول." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="lang-ar">
-  <div class="advisory">
-    <strong class="t-ar">تنبيه قبل أي زيارة:</strong>
-    <strong class="t-en">Before any visit:</strong>
-    <span class="t-ar"> حتى 23 كانون الأول 2026، تنصح الخارجية البريطانية بعدم السفر إلى أجزاء واسعة من قضاء الهرمل، وتدعو جهات أخرى إلى تجنّب محافظة بعلبك–الهرمل. الوضع قد يتغيّر بسرعة. راجع التحذيرات الرسمية قبل التحرك: </span>
-    <span class="t-en"> As of 23 December 2026, the UK advises against all travel to large parts of Hermel district, and other governments advise against travel to Baalbek-Hermel. Conditions can change quickly. Check official advice before travelling: </span>
-    <a href="https://www.gov.uk/foreign-travel-advice/lebanon" target="_blank" rel="noopener">GOV.UK</a>
-  </div>
-
   <header class="nav">
     <a class="brand" href="#top">
       <span class="brand-mark"></span>
@@ -213,14 +202,15 @@
     <section id="city">
       <div class="section-head">
         <div class="kicker"><span class="t-ar">الحياة اليومية</span><span class="t-en">Daily life</span></div>
-        <h2><span class="t-ar">المدينة والمحلات والخدمات</span><span class="t-en">The town, shops, and services</span></h2>
-        <p class="t-ar">مدينة الهرمل فيها سوق يومي، ومحلات مواد غذائية، وأفران، وصيدليات، ومحطات وقود، ومطاعم، وبعض البنوك والخدمات. هذا القسم يساعد الزائر يعرف ماذا يجد، من دون اختراع أسماء محلات غير مؤكدة.</p>
-        <p class="t-en">Hermel town has a daily market, grocery shops, bakeries, pharmacies, fuel stations, restaurants, and some banks and services. This section tells a visitor what to expect, without inventing unverified shop names.</p>
+        <h2><span class="t-ar">المحلات والعناوين والهواتف</span><span class="t-en">Shops, addresses, and phones</span></h2>
+        <p class="t-ar">كل بطاقة فيها الاسم والعنوان ورقم الهاتف المنشور، ورابط للموقع على الخريطة. الصيدليات والمستشفيات مأخوذة من وزارة الصحة. باقي الأسماء من صفحات المحلات والأدلة المنشورة. الأرقام بتتغيّر، فاتّصل قبل ما تروح.</p>
+        <p class="t-en">Each card has the published name, address, and phone, plus a map link. Pharmacies and hospitals come from the Ministry of Public Health. Other names come from the businesses’ own pages and published directories. Numbers change, so call before you go.</p>
       </div>
 
-      <input id="placeSearch" type="search" placeholder="ابحث: مطعم، مستشفى، سوق..." style="width:min(520px,100%);padding:12px 14px;border-radius:14px;border:1px solid var(--line);margin-bottom:12px;" />
+      <input id="placeSearch" type="search" placeholder="ابحث: صيدلية، مطعم، سوق، هاتف..." style="width:min(520px,100%);padding:12px 14px;border-radius:14px;border:1px solid var(--line);margin-bottom:12px;" />
       <div class="chips">
         <button class="chip active" data-filter="all" type="button"><span class="t-ar">الكل</span><span class="t-en">All</span></button>
+        <button class="chip" data-filter="pharmacy" type="button"><span class="t-ar">صيدليات</span><span class="t-en">Pharmacies</span></button>
         <button class="chip" data-filter="shop" type="button"><span class="t-ar">محلات وسوق</span><span class="t-en">Shops & market</span></button>
         <button class="chip" data-filter="food" type="button"><span class="t-ar">أكل</span><span class="t-en">Food</span></button>
         <button class="chip" data-filter="stay" type="button"><span class="t-ar">مبيت</span><span class="t-en">Stay</span></button>
@@ -228,70 +218,338 @@
       </div>
 
       <div class="grid-3">
-        <article class="place" data-cat="shop" data-search="سوق market مواد غذائية supermarket فرن bakery">
-          <h3><span class="t-ar">سوق المدينة</span><span class="t-en">Town market</span></h3>
-          <p class="t-ar">في وسط الهرمل تجد خضرة وفواكه ومواد غذائية وخبزاً واحتياجات يومية. هذا أول مكان يقصده الزائر إذا احتاج ماء أو طعاماً أو شريحة هاتف.</p>
-          <p class="t-en">In central Hermel you will find produce, groceries, bread, and daily needs. This is the first stop if you need water, food, or a phone top-up.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية الجواد Al Jawad Pharmacy حي الدورة، الشارع العام، الهرمل Dawra, main street, Hermel 03/149096 08/201466 pharmacy">
+          <h3><span class="t-ar">صيدلية الجواد</span><span class="t-en">Al Jawad Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي الدورة، الشارع العام، الهرمل</p>
+          <p class="t-en">Address: Dawra, main street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613149096">03/149096</a> · <a href="tel:+9618201466">08/201466</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613149096">03/149096</a> · <a href="tel:+9618201466">08/201466</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+الجواد+حي+الدورة،+الشارع+العام،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="shop" data-search="صيدلية pharmacy دواء">
-          <h3><span class="t-ar">صيدليات</span><span class="t-en">Pharmacies</span></h3>
-          <p class="t-ar">في المدينة صيدليات. إذا معك دواء دائم، أحضره معك، ولا تعتمد على إيجاده في آخر لحظة.</p>
-          <p class="t-en">The town has pharmacies. If you take regular medicine, bring it with you and do not rely on finding it at the last minute.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية أماني Amani Pharmacy حي البويضة، الشارع العام، الهرمل Bouaida, main street, Hermel 08/201602 pharmacy">
+          <h3><span class="t-ar">صيدلية أماني</span><span class="t-en">Amani Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي البويضة، الشارع العام، الهرمل</p>
+          <p class="t-en">Address: Bouaida, main street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201602">08/201602</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201602">08/201602</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+أماني+حي+البويضة،+الشارع+العام،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="shop" data-search="وقود محطة fuel benzine">
-          <h3><span class="t-ar">محطات الوقود</span><span class="t-en">Fuel stations</span></h3>
-          <p class="t-ar">املأ الخزان قبل الطرق الجبلية أو الحدودية. بعض القرى بعيدة، والخدمات ليست موزعة كما في المدن الكبرى.</p>
-          <p class="t-en">Fill the tank before mountain or border roads. Some villages are far apart, and services are not spread out as they are in larger cities.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية الحكمة Al Hikmeh Pharmacy حي المعالي، الشارع الرئيسي، الهرمل Maali, main street, Hermel pharmacy">
+          <h3><span class="t-ar">صيدلية الحكمة</span><span class="t-en">Al Hikmeh Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي المعالي، الشارع الرئيسي، الهرمل</p>
+          <p class="t-en">Address: Maali, main street, Hermel</p>
+          <p class="t-ar">الهاتف: غير منشور</p>
+          <p class="t-en">Phone: not published</p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+الحكمة+حي+المعالي،+الشارع+الرئيسي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="food" data-search="ترويت trout سمكة الترويت مطعم assi">
-          <h3><span class="t-ar">سمكة الترويت</span><span class="t-en">Samaket el-Trout</span></h3>
-          <p class="t-ar">مطعم على العاصي ذُكر في دليل Lebanon Traveler سنة 2020، ومعروف بأكل الترويت. أكّد أنه ما زال يعمل قبل الذهاب.</p>
-          <p class="t-en">A riverside restaurant named in Lebanon Traveler’s 2020 guide, known for trout. Confirm it is still operating before you go.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية البتول الطبية Al Batoul Medical Pharmacy الهرمل، عقار 3318 Hermel, plot 3318 08/201889 pharmacy">
+          <h3><span class="t-ar">صيدلية البتول الطبية</span><span class="t-en">Al Batoul Medical Pharmacy</span></h3>
+          <p class="t-ar">العنوان: الهرمل، عقار 3318</p>
+          <p class="t-en">Address: Hermel, plot 3318</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201889">08/201889</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201889">08/201889</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+البتول+الطبية+الهرمل،+عقار+3318"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="food" data-search="روضة العاصي rawdet مطعم">
-          <h3><span class="t-ar">روضة العاصي</span><span class="t-en">Rawdet el-Assi</span></h3>
-          <p class="t-ar">من المطاعم المطلة على النهر والواردة في الدليل نفسه. الأكل المحلي هنا يدور حول السمك والمازة والهواء البارد قرب الماء.</p>
-          <p class="t-en">Another riverside restaurant listed in the same guide. Local eating here centres on fish, mezze, and the cooler air by the water.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية الزهراء Al Zahraa Pharmacy القصر، الشارع الرئيسي Qasr, main street pharmacy">
+          <h3><span class="t-ar">صيدلية الزهراء</span><span class="t-en">Al Zahraa Pharmacy</span></h3>
+          <p class="t-ar">العنوان: القصر، الشارع الرئيسي</p>
+          <p class="t-en">Address: Qasr, main street</p>
+          <p class="t-ar">الهاتف: غير منشور</p>
+          <p class="t-en">Phone: not published</p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+الزهراء+القصر،+الشارع+الرئيسي"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="food" data-search="نبع العاصي nabeh barbecue">
-          <h3><span class="t-ar">نبع العاصي</span><span class="t-en">Nabeh el-Assi</span></h3>
-          <p class="t-ar">عند منبع النهر: أكل، أو طاولات ومشاوي لمن يريد أن يحضّر طعامه. مناسب للعائلات إذا كان الوضع يسمح بالتنقل.</p>
-          <p class="t-en">At the river source: food, or tables and barbecues if you prefer to cook. Suitable for families when movement is safe.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية الشعب الجديدة Al Shaab Pharmacy حارة السبيل، الدورة، الهرمل Sabil, Dawra, Hermel 08/200050 pharmacy">
+          <h3><span class="t-ar">صيدلية الشعب الجديدة</span><span class="t-en">Al Shaab Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حارة السبيل، الدورة، الهرمل</p>
+          <p class="t-en">Address: Sabil, Dawra, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200050">08/200050</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200050">08/200050</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+الشعب+الجديدة+حارة+السبيل،+الدورة،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="food" data-search="جزيرة الفردوس jaziret">
-          <h3><span class="t-ar">جزيرة الفردوس</span><span class="t-en">Jaziret el-Ferdaus</span></h3>
-          <p class="t-ar">ذُكر سنة 2020 كمطعم يقدّم مشروبات روحية، وهو أمر غير متوفر في كل مطاعم المنطقة.</p>
-          <p class="t-en">Listed in 2020 as a restaurant serving alcohol, which is not available in every local restaurant.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية الشفاء Al Shifaa Pharmacy الدورة، الهرمل Dawra, Hermel 08/201166 pharmacy">
+          <h3><span class="t-ar">صيدلية الشفاء</span><span class="t-en">Al Shifaa Pharmacy</span></h3>
+          <p class="t-ar">العنوان: الدورة، الهرمل</p>
+          <p class="t-en">Address: Dawra, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201166">08/201166</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201166">08/201166</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+الشفاء+الدورة،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="stay" data-search="lazord hotel فندق لازورد">
-          <h3><span class="t-ar">فندق لازورد</span><span class="t-en">Lazord Hotel</span></h3>
-          <p class="t-ar">فندق من فئة ثلاث نجوم، ذُكر مع مسبح ومطعم. اتصل وتأكد من السعر والتوفر قبل الوصول.</p>
-          <p class="t-en">A three-star hotel listed with a pool and restaurant. Call to confirm price and availability before arrival.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية الهرمل الكبرى Hermel Al Kobra Pharmacy الضيعة، الشارع الرئيسي، مقابل السرايا الجديد Dayaa, main street, opposite the new Serail 08/200947 pharmacy">
+          <h3><span class="t-ar">صيدلية الهرمل الكبرى</span><span class="t-en">Hermel Al Kobra Pharmacy</span></h3>
+          <p class="t-ar">العنوان: الضيعة، الشارع الرئيسي، مقابل السرايا الجديد</p>
+          <p class="t-en">Address: Dayaa, main street, opposite the new Serail</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200947">08/200947</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200947">08/200947</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+الهرمل+الكبرى+الضيعة،+الشارع+الرئيسي،+مقابل+السرايا+الجديد"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="stay" data-search="الكواخ الجرد اللزاب نزل ecolodge">
-          <h3><span class="t-ar">نُزل بيئية</span><span class="t-en">Eco-lodges</span></h3>
-          <p class="t-ar">ذُكرت أسماء مثل الكواخ، والجرد، ونادي ونزل اللزاب، إضافة إلى نادي الأورونت للمبيت في كابين أو خيمة. هذه القائمة من دليل 2020 وتحتاج تأكيداً.</p>
-          <p class="t-en">Names listed in 2020 include Al-Kwakh, Al-Jord, Lazzab Club and Lodge, and L’Oronte Club for cabins or tents. Confirm before relying on any of them.</p>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية بلال Bilal Pharmacy القصر، حي رأس النبع، الشارع العام Qasr, Ras al-Nabaa, main street 08/206215 pharmacy">
+          <h3><span class="t-ar">صيدلية بلال</span><span class="t-en">Bilal Pharmacy</span></h3>
+          <p class="t-ar">العنوان: القصر، حي رأس النبع، الشارع العام</p>
+          <p class="t-en">Address: Qasr, Ras al-Nabaa, main street</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618206215">08/206215</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618206215">08/206215</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+بلال+القصر،+حي+رأس+النبع،+الشارع+العام"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="service" data-search="مستشفى حكومي hospital 08 225310">
+        <article class="place" data-cat="pharmacy" data-search="صيدلية النور Al Nour Pharmacy شارع الدورة، الهرمل Dawra street, Hermel 03/693459 pharmacy">
+          <h3><span class="t-ar">صيدلية النور</span><span class="t-en">Al Nour Pharmacy</span></h3>
+          <p class="t-ar">العنوان: شارع الدورة، الهرمل</p>
+          <p class="t-en">Address: Dawra street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613693459">03/693459</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613693459">03/693459</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+النور+شارع+الدورة،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية سيلينتيا Celintia Pharmacy حي الدورة، الشارع العام، الهرمل Dawra, main street, Hermel 08/230181 pharmacy">
+          <h3><span class="t-ar">صيدلية سيلينتيا</span><span class="t-en">Celintia Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي الدورة، الشارع العام، الهرمل</p>
+          <p class="t-en">Address: Dawra, main street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618230181">08/230181</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618230181">08/230181</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+سيلينتيا+حي+الدورة،+الشارع+العام،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية ناهد Nahed Pharmacy حي المرح، الشارع العام، الهرمل Morh, main street, Hermel 08/200258 pharmacy">
+          <h3><span class="t-ar">صيدلية ناهد</span><span class="t-en">Nahed Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي المرح، الشارع العام، الهرمل</p>
+          <p class="t-en">Address: Morh, main street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200258">08/200258</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200258">08/200258</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+ناهد+حي+المرح،+الشارع+العام،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية طارق Tarek Pharmacy حي المعالي، الشارع الرئيسي، الهرمل Maali, main street, Hermel 08/201405 pharmacy">
+          <h3><span class="t-ar">صيدلية طارق</span><span class="t-en">Tarek Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي المعالي، الشارع الرئيسي، الهرمل</p>
+          <p class="t-en">Address: Maali, main street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201405">08/201405</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201405">08/201405</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+طارق+حي+المعالي،+الشارع+الرئيسي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية عامر Amer Pharmacy حي سوق الضيعة، الهرمل Souk al-Dayaa, Hermel 08/201409 pharmacy">
+          <h3><span class="t-ar">صيدلية عامر</span><span class="t-en">Amer Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي سوق الضيعة، الهرمل</p>
+          <p class="t-en">Address: Souk al-Dayaa, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201409">08/201409</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201409">08/201409</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+عامر+حي+سوق+الضيعة،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية غادة Ghada Pharmacy حي المعالي، شارع التل، الهرمل Maali, Tall street, Hermel 03/862564 pharmacy">
+          <h3><span class="t-ar">صيدلية غادة</span><span class="t-en">Ghada Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي المعالي، شارع التل، الهرمل</p>
+          <p class="t-en">Address: Maali, Tall street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613862564">03/862564</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613862564">03/862564</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+غادة+حي+المعالي،+شارع+التل،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية محمد علام Mohamad Allam Pharmacy حي المعالي، الشارع العام، الهرمل Maali, main street, Hermel 08/200008 pharmacy">
+          <h3><span class="t-ar">صيدلية محمد علام</span><span class="t-en">Mohamad Allam Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي المعالي، الشارع العام، الهرمل</p>
+          <p class="t-en">Address: Maali, main street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200008">08/200008</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200008">08/200008</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+محمد+علام+حي+المعالي،+الشارع+العام،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية ميديكال Medical Hermel Pharmacy حي الدورة، شارع الدورة، الهرمل Dawra street, Hermel 08/200009 pharmacy">
+          <h3><span class="t-ar">صيدلية ميديكال</span><span class="t-en">Medical Hermel Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي الدورة، شارع الدورة، الهرمل</p>
+          <p class="t-en">Address: Dawra street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200009">08/200009</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200009">08/200009</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+ميديكال+حي+الدورة،+شارع+الدورة،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية وسيم Wasim Pharmacy حي المعالي، الشارع العام، الهرمل Maali, main street, Hermel 08/201456 pharmacy">
+          <h3><span class="t-ar">صيدلية وسيم</span><span class="t-en">Wasim Pharmacy</span></h3>
+          <p class="t-ar">العنوان: حي المعالي، الشارع العام، الهرمل</p>
+          <p class="t-en">Address: Maali, main street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201456">08/201456</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201456">08/201456</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+وسيم+حي+المعالي،+الشارع+العام،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="pharmacy" data-search="صيدلية يارا Yara Pharmacy المعالي، الهرمل Maali, Hermel 08/200069 pharmacy">
+          <h3><span class="t-ar">صيدلية يارا</span><span class="t-en">Yara Pharmacy</span></h3>
+          <p class="t-ar">العنوان: المعالي، الهرمل</p>
+          <p class="t-en">Address: Maali, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200069">08/200069</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200069">08/200069</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=صيدلية+يارا+المعالي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="shop" data-search="M&M Market M&M Market طريق الهرمل–رأس بعلبك Hermel–Ras Baalbek road 81/829350 shop">
+          <h3><span class="t-ar">M&M Market</span><span class="t-en">M&M Market</span></h3>
+          <p class="t-ar">العنوان: طريق الهرمل–رأس بعلبك</p>
+          <p class="t-en">Address: Hermel–Ras Baalbek road</p>
+          <p class="t-ar">الهاتف: <a href="tel:+96181829350">81/829350</a></p>
+          <p class="t-en">Phone: <a href="tel:+96181829350">81/829350</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=M&M+Market+طريق+الهرمل–رأس+بعلبك"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="shop" data-search="سوق السهيلي Sahili Market السبيل، الهرمل Sabil, Hermel 70/610823 shop">
+          <h3><span class="t-ar">سوق السهيلي</span><span class="t-en">Sahili Market</span></h3>
+          <p class="t-ar">العنوان: السبيل، الهرمل</p>
+          <p class="t-en">Address: Sabil, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+96170610823">70/610823</a></p>
+          <p class="t-en">Phone: <a href="tel:+96170610823">70/610823</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=سوق+السهيلي+السبيل،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="shop" data-search="عساف سيل Assaf Cell الدورة، والمعالي على الطريق العام، الهرمل Dawra, and Maali on the main road, Hermel 71/005655 70/606490 shop">
+          <h3><span class="t-ar">عساف سيل</span><span class="t-en">Assaf Cell</span></h3>
+          <p class="t-ar">العنوان: الدورة، والمعالي على الطريق العام، الهرمل</p>
+          <p class="t-en">Address: Dawra, and Maali on the main road, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+96171005655">71/005655</a> · <a href="tel:+96170606490">70/606490</a></p>
+          <p class="t-en">Phone: <a href="tel:+96171005655">71/005655</a> · <a href="tel:+96170606490">70/606490</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=عساف+سيل+الدورة،+والمعالي+على+الطريق+العام،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="shop" data-search="نايا سيل Naya Cell طريق المنصورة الرئيسي، قرب محطة MN، الهرمل Mansoura main road, near MN station, Hermel 71/208408 shop">
+          <h3><span class="t-ar">نايا سيل</span><span class="t-en">Naya Cell</span></h3>
+          <p class="t-ar">العنوان: طريق المنصورة الرئيسي، قرب محطة MN، الهرمل</p>
+          <p class="t-en">Address: Mansoura main road, near MN station, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+96171208408">71/208408</a></p>
+          <p class="t-en">Phone: <a href="tel:+96171208408">71/208408</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=نايا+سيل+طريق+المنصورة+الرئيسي،+قرب+محطة+MN،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="shop" data-search="محطة السنديانة Al Sindiana petrol station المرح، الهرمل Al Morh, Hermel 03/666532 shop">
+          <h3><span class="t-ar">محطة السنديانة</span><span class="t-en">Al Sindiana petrol station</span></h3>
+          <p class="t-ar">العنوان: المرح، الهرمل</p>
+          <p class="t-en">Address: Al Morh, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613666532">03/666532</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613666532">03/666532</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=محطة+السنديانة+المرح،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="shop" data-search="محطة Medco Medco Hermel الدورة، الهرمل Dawra, Hermel shop">
+          <h3><span class="t-ar">محطة Medco</span><span class="t-en">Medco Hermel</span></h3>
+          <p class="t-ar">العنوان: الدورة، الهرمل</p>
+          <p class="t-en">Address: Dawra, Hermel</p>
+          <p class="t-ar">الهاتف: غير منشور</p>
+          <p class="t-en">Phone: not published</p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=محطة+Medco+الدورة،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="food" data-search="مطعم نسمات العاصي Nassamat al-Assi جسر العاصي، الهرمل Assi bridge, Hermel 70/695554 08/200554 food">
+          <h3><span class="t-ar">مطعم نسمات العاصي</span><span class="t-en">Nassamat al-Assi</span></h3>
+          <p class="t-ar">العنوان: جسر العاصي، الهرمل</p>
+          <p class="t-en">Address: Assi bridge, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+96170695554">70/695554</a> · <a href="tel:+9618200554">08/200554</a></p>
+          <p class="t-en">Phone: <a href="tel:+96170695554">70/695554</a> · <a href="tel:+9618200554">08/200554</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=مطعم+نسمات+العاصي+جسر+العاصي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="food" data-search="روضة العاصي Rawdet al-Assi جسر العاصي، مقابل محطة الأمانة، الهرمل Assi bridge, opposite Amana station, Hermel 03/723933 food">
+          <h3><span class="t-ar">روضة العاصي</span><span class="t-en">Rawdet al-Assi</span></h3>
+          <p class="t-ar">العنوان: جسر العاصي، مقابل محطة الأمانة، الهرمل</p>
+          <p class="t-en">Address: Assi bridge, opposite Amana station, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613723933">03/723933</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613723933">03/723933</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=روضة+العاصي+جسر+العاصي،+مقابل+محطة+الأمانة،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="food" data-search="روتانا العاصي Rotana al-Assi نهر العاصي، الهرمل Assi river, Hermel 03/357602 food">
+          <h3><span class="t-ar">روتانا العاصي</span><span class="t-en">Rotana al-Assi</span></h3>
+          <p class="t-ar">العنوان: نهر العاصي، الهرمل</p>
+          <p class="t-en">Address: Assi river, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613357602">03/357602</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613357602">03/357602</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=روتانا+العاصي+نهر+العاصي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="food" data-search="مسمكة ومطعم ترويت Trout restaurant الشحوط، الهرمل Chahout, Hermel 70/713501 08/200874 food">
+          <h3><span class="t-ar">مسمكة ومطعم ترويت</span><span class="t-en">Trout restaurant</span></h3>
+          <p class="t-ar">العنوان: الشحوط، الهرمل</p>
+          <p class="t-en">Address: Chahout, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+96170713501">70/713501</a> · <a href="tel:+9618200874">08/200874</a></p>
+          <p class="t-en">Phone: <a href="tel:+96170713501">70/713501</a> · <a href="tel:+9618200874">08/200874</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=مسمكة+ومطعم+ترويت+الشحوط،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="food" data-search="جنة العاصي Jannat al-Assi بعد جسر العاصي بحوالي 1300 متر، الشواغير About 1300 m after the Assi bridge, Chouaghir 03/454980 03/013203 food">
+          <h3><span class="t-ar">جنة العاصي</span><span class="t-en">Jannat al-Assi</span></h3>
+          <p class="t-ar">العنوان: بعد جسر العاصي بحوالي 1300 متر، الشواغير</p>
+          <p class="t-en">Address: About 1300 m after the Assi bridge, Chouaghir</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613454980">03/454980</a> · <a href="tel:+9613013203">03/013203</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613454980">03/454980</a> · <a href="tel:+9613013203">03/013203</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=جنة+العاصي+بعد+جسر+العاصي+بحوالي+1300+متر،+الشواغير"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="food" data-search="مطعم الفيحاء Al Fayhaa restaurant الشواغير، على ضفة العاصي Chouaghir, on the Orontes bank 03/942870 food">
+          <h3><span class="t-ar">مطعم الفيحاء</span><span class="t-en">Al Fayhaa restaurant</span></h3>
+          <p class="t-ar">العنوان: الشواغير، على ضفة العاصي</p>
+          <p class="t-en">Address: Chouaghir, on the Orontes bank</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613942870">03/942870</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613942870">03/942870</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=مطعم+الفيحاء+الشواغير،+على+ضفة+العاصي"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="stay" data-search="منتجع لازورد Lazord Hotel Resort الهرمل Hermel 03/686747 stay">
+          <h3><span class="t-ar">منتجع لازورد</span><span class="t-en">Lazord Hotel Resort</span></h3>
+          <p class="t-ar">العنوان: الهرمل</p>
+          <p class="t-en">Address: Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9613686747">03/686747</a></p>
+          <p class="t-en">Phone: <a href="tel:+9613686747">03/686747</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=منتجع+لازورد+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="stay" data-search="منتجع نبع العاصي Assi Spring Resort رأس العاصي، الهرمل Ras el-Assi, Hermel 70/097984 stay">
+          <h3><span class="t-ar">منتجع نبع العاصي</span><span class="t-en">Assi Spring Resort</span></h3>
+          <p class="t-ar">العنوان: رأس العاصي، الهرمل</p>
+          <p class="t-en">Address: Ras el-Assi, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+96170097984">70/097984</a></p>
+          <p class="t-en">Phone: <a href="tel:+96170097984">70/097984</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=منتجع+نبع+العاصي+رأس+العاصي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="service" data-search="مستشفى الهرمل الحكومي Hermel Governmental Hospital الهرمل Hermel 08/225310 08/225312 08/225313 service">
           <h3><span class="t-ar">مستشفى الهرمل الحكومي</span><span class="t-en">Hermel Governmental Hospital</span></h3>
-          <p class="t-ar">الهاتف المنشور لدى وزارة الصحة: 08 225310. في القضاء أيضاً مستشفيات خاصة ذُكرت في تقارير محلية، منها البتول وابن سينا.</p>
-          <p class="t-en">Phone published by the Ministry of Public Health: 08 225310. Local reports also mention private hospitals, including Al-Batoul and Ibn Sina.</p>
+          <p class="t-ar">العنوان: الهرمل</p>
+          <p class="t-en">Address: Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618225310">08/225310</a> · <a href="tel:+9618225312">08/225312</a> · <a href="tel:+9618225313">08/225313</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618225310">08/225310</a> · <a href="tel:+9618225312">08/225312</a> · <a href="tel:+9618225313">08/225313</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=مستشفى+الهرمل+الحكومي+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="service" data-search="بلدية سرايا municipality serail">
-          <h3><span class="t-ar">البلدية والسرايا</span><span class="t-en">Municipality and Serail</span></h3>
-          <p class="t-ar">بلدية الهرمل من أقدم بلديات القضاء، والسرايا تضم القائمقامية. لأي معاملة رسمية، ابدأ من مركز المدينة.</p>
-          <p class="t-en">Hermel Municipality is one of the oldest in the district, and the Serail houses the district administration. For official matters, start in the town centre.</p>
+        <article class="place" data-cat="service" data-search="مستشفى البتول Al Batoul Hospital محلة العالي، الهرمل Maali, Hermel 08/200118 service">
+          <h3><span class="t-ar">مستشفى البتول</span><span class="t-en">Al Batoul Hospital</span></h3>
+          <p class="t-ar">العنوان: محلة العالي، الهرمل</p>
+          <p class="t-en">Address: Maali, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200118">08/200118</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200118">08/200118</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=مستشفى+البتول+محلة+العالي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
-        <article class="place" data-cat="service" data-search="تجديف rafting نادي">
-          <h3><span class="t-ar">التجديف والمخيمات</span><span class="t-en">Rafting and camping</span></h3>
-          <p class="t-ar">نُظّمت في العاصي أنشطة تجديف وتخييم عبر أندية محلية. لا تنزل إلى النهر وحدك، واسأل عن الوضع والطقس والتيار في اليوم نفسه.</p>
-          <p class="t-en">Rafting and camping have been organised on the Orontes by local clubs. Do not enter the river alone, and ask about conditions, weather, and current on the same day.</p>
+        <article class="place" data-cat="service" data-search="مستشفى العاصي Al Assi Hospital شارع التل، الهرمل Tall street, Hermel 08/200234 08/200795 service">
+          <h3><span class="t-ar">مستشفى العاصي</span><span class="t-en">Al Assi Hospital</span></h3>
+          <p class="t-ar">العنوان: شارع التل، الهرمل</p>
+          <p class="t-en">Address: Tall street, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200234">08/200234</a> · <a href="tel:+9618200795">08/200795</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200234">08/200234</a> · <a href="tel:+9618200795">08/200795</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=مستشفى+العاصي+شارع+التل،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="service" data-search="مركز الهرمل الصحي الحكومي Hermel governmental health centre الهرمل Hermel 08/201599 service">
+          <h3><span class="t-ar">مركز الهرمل الصحي الحكومي</span><span class="t-en">Hermel governmental health centre</span></h3>
+          <p class="t-ar">العنوان: الهرمل</p>
+          <p class="t-en">Address: Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201599">08/201599</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201599">08/201599</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=مركز+الهرمل+الصحي+الحكومي+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="service" data-search="الصليب الأحمر اللبناني – الهرمل Lebanese Red Cross – Hermel الهرمل Hermel 08/200089 service">
+          <h3><span class="t-ar">الصليب الأحمر اللبناني – الهرمل</span><span class="t-en">Lebanese Red Cross – Hermel</span></h3>
+          <p class="t-ar">العنوان: الهرمل</p>
+          <p class="t-en">Address: Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200089">08/200089</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200089">08/200089</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=الصليب+الأحمر+اللبناني+–+الهرمل+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="service" data-search="البتول الصحي Al Batoul health centre المعالي، الهرمل Maali, Hermel 08/201151 service">
+          <h3><span class="t-ar">البتول الصحي</span><span class="t-en">Al Batoul health centre</span></h3>
+          <p class="t-ar">العنوان: المعالي، الهرمل</p>
+          <p class="t-en">Address: Maali, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201151">08/201151</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201151">08/201151</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=البتول+الصحي+المعالي،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="service" data-search="بلدية الهرمل Hermel Municipality بعد السرايا، الهرمل After the Serail, Hermel 08/200004 08/200005 service">
+          <h3><span class="t-ar">بلدية الهرمل</span><span class="t-en">Hermel Municipality</span></h3>
+          <p class="t-ar">العنوان: بعد السرايا، الهرمل</p>
+          <p class="t-en">Address: After the Serail, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618200004">08/200004</a> · <a href="tel:+9618200005">08/200005</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618200004">08/200004</a> · <a href="tel:+9618200005">08/200005</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=بلدية+الهرمل+بعد+السرايا،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
+        </article>
+        <article class="place" data-cat="service" data-search="BLC Bank BLC Bank مركز شاهين، الهرمل Shahine Center, Hermel 08/201771 service">
+          <h3><span class="t-ar">BLC Bank</span><span class="t-en">BLC Bank</span></h3>
+          <p class="t-ar">العنوان: مركز شاهين، الهرمل</p>
+          <p class="t-en">Address: Shahine Center, Hermel</p>
+          <p class="t-ar">الهاتف: <a href="tel:+9618201771">08/201771</a></p>
+          <p class="t-en">Phone: <a href="tel:+9618201771">08/201771</a></p>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=BLC+Bank+مركز+شاهين،+الهرمل"><span class="t-ar">الموقع على الخريطة</span><span class="t-en">Open map</span></a>
         </article>
       </div>
       <div class="note">
-        <span class="t-ar">أسماء المطاعم والفنادق مأخوذة من دليل سياحي منشور سنة 2020. المحلات تتغيّر، والأرقام قد تتبدل. إذا بدك دليل محلات كامل بأسماء أصحابها، لازم ينجمع من أهل الهرمل مباشرة.</span>
-        <span class="t-en">Restaurant and hotel names come from a 2020 travel guide. Shops change, and phone numbers may change. A complete shop directory with owner names would need to be collected directly from people in Hermel.</span>
+        <span class="t-ar">هيدي المحلات اللي إلها اسم وعنوان منشورين. مش كل دكان بالهرمل موجود عالإنترنت، وإذا رقم ناقص فمعناه إنه مش منشور. إذا عندك أسماء وأرقام من أهل الهرمل، فينا نزيدها.</span>
+        <span class="t-en">These are the places with a published name and address. Not every shop in Hermel is online, and a missing phone means none was published. Local names and numbers can be added.</span>
       </div>
     </section>
 
@@ -302,10 +560,10 @@
       </div>
       <div class="grid-2">
         <div class="timeline">
-          <div class="step"><b>1</b><div><strong class="t-ar">تحقق من الوضع</strong><strong class="t-en">Check the situation</strong><p class="t-ar">الهرمل منطقة حدودية. في نهاية 2026 صدرت تحذيرات دولية واضحة. لا تعتمد على هذا الموقع وحده.</p><p class="t-en">Hermel is a border region. At the end of 2026, clear international warnings were in force. Do not rely on this site alone.</p></div></div>
-          <div class="step"><b>2</b><div><strong class="t-ar">الطريق</strong><strong class="t-en">The road</strong><p class="t-ar">من بيروت: طريق دمشق حتى زحلة، ثم بعلبك، ثم رأس بعلبك–الهرمل. الرحلة عادة بين ساعتين ونصف وثلاث ساعات، إذا الطريق سالكة.</p><p class="t-en">From Beirut: the Damascus road to Zahle, then Baalbek, then Ras Baalbek–Hermel. The drive is usually two and a half to three hours if the road is open.</p></div></div>
-          <div class="step"><b>3</b><div><strong class="t-ar">السيارة</strong><strong class="t-en">The car</strong><p class="t-ar">السيارة أفضل وسيلة. بعض طرق القرى والجرود لا تناسب كل السيارات. لا تعتمد على إضاءة الطريق ليلاً.</p><p class="t-en">A car is the practical way to move. Some village and highland roads do not suit every vehicle. Do not count on road lighting at night.</p></div></div>
-          <div class="step"><b>4</b><div><strong class="t-ar">المال والاتصال</strong><strong class="t-en">Money and signal</strong><p class="t-ar">احمل نقداً كافياً. الصراف قد لا يكون متاحاً كما تتوقع، والتغطية تضعف في بعض الأودية.</p><p class="t-en">Carry enough cash. ATMs may not be as available as you expect, and signal weakens in some valleys.</p></div></div>
+          <div class="step"><b>1</b><div><strong class="t-ar">الطريق</strong><strong class="t-en">The road</strong><p class="t-ar">من بيروت: طريق دمشق حتى زحلة، ثم بعلبك، ثم رأس بعلبك–الهرمل. الرحلة عادة بين ساعتين ونصف وثلاث ساعات.</p><p class="t-en">From Beirut: the Damascus road to Zahle, then Baalbek, then Ras Baalbek–Hermel. The drive is usually two and a half to three hours.</p></div></div>
+          <div class="step"><b>2</b><div><strong class="t-ar">السيارة</strong><strong class="t-en">The car</strong><p class="t-ar">السيارة أفضل وسيلة. بعض طرق القرى والجرود لا تناسب كل السيارات. لا تعتمد على إضاءة الطريق ليلاً.</p><p class="t-en">A car is the practical way to move. Some village and highland roads do not suit every vehicle. Do not count on road lighting at night.</p></div></div>
+          <div class="step"><b>3</b><div><strong class="t-ar">المال والاتصال</strong><strong class="t-en">Money and signal</strong><p class="t-ar">احمل نقداً كافياً. الصراف قد لا يكون متاحاً كما تتوقع، والتغطية تضعف في بعض الأودية.</p><p class="t-en">Carry enough cash. ATMs may not be as available as you expect, and signal weakens in some valleys.</p></div></div>
+          <div class="step"><b>4</b><div><strong class="t-ar">المحلات</strong><strong class="t-en">Shops</strong><p class="t-ar">قبل ما توصل، افتح قسم المحلات: في أسماء الصيدليات والمطاعم والخدمات مع العنوان والهاتف.</p><p class="t-en">Before you arrive, open the shops section: pharmacies, restaurants, and services are listed with address and phone.</p></div></div>
         </div>
         <div>
           <div class="card"><div class="card-body">
@@ -330,7 +588,7 @@
       </div>
 
       <div class="section-head" style="margin-top:42px;">
-        <h2><span class="t-ar">مسار يوم واحد، إذا كان الوضع يسمح</span><span class="t-en">A one-day route, if conditions allow</span></h2>
+        <h2><span class="t-ar">مسار يوم واحد</span><span class="t-en">A one-day route</span></h2>
       </div>
       <div class="grid-4">
         <div class="place"><h3>1</h3><p class="t-ar">القاموع صباحاً، قبل اشتداد الحر.</p><p class="t-en">The pyramid in the morning, before the heat rises.</p></div>
@@ -354,8 +612,8 @@
       <span class="t-en">Hermel Guide is an introduction, not an official authority or a travel agency.</span>
     </p>
     <p class="credit">
-      <span class="t-ar">الصور: Rabih omeiri عبر Wikimedia Commons، برخصة CC BY-SA 4.0. المصادر الأساسية: Lebanon Traveler، ويكيبيديا، المفكرة القانونية، وزارة الصحة اللبنانية، وتحذيرات السفر الرسمية المحدّثة في كانون الأول 2026.</span>
-      <span class="t-en">Photos: Rabih omeiri via Wikimedia Commons, CC BY-SA 4.0. Main sources: Lebanon Traveler, Wikipedia, Legal Agenda, Lebanon’s Ministry of Public Health, and official travel advice current in December 2026.</span>
+      <span class="t-ar">الصور: Rabih omeiri عبر Wikimedia Commons، برخصة CC BY-SA 4.0. المصادر الأساسية: ويكيبيديا، المفكرة القانونية، وزارة الصحة اللبنانية، وصفحات المحلات والأدلة المنشورة.</span>
+      <span class="t-en">Photos: Rabih omeiri via Wikimedia Commons, CC BY-SA 4.0. Main sources: Wikipedia, Legal Agenda, Lebanon’s Ministry of Public Health, and published business pages and directories.</span>
     </p>
   </footer>
   <script src="app.js"></script>
